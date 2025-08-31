@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "517984014234",
+    "project_id": "kwatch-b5349",
+    "storage_bucket": "kwatch-b5349.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:517984014234:android:6997763b0f28ce2c3eb423",
+        "android_client_info": {
+          "package_name": "com.jcoding.kwatch"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "517984014234-4g9eb0501o93cv11dfpbv0nblao3lfbc.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDV_mswKjtazzIXjE5zP5pBOdXVoF1dKwg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "517984014234-4g9eb0501o93cv11dfpbv0nblao3lfbc.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

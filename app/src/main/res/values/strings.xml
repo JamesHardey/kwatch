@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">KWatch</string>
+
+    <string name="terms">
+        This mobile app is governed by the following terms and conditions. By using the app, you agree to be bound by these terms. You must be at least 18 years old to use the app. You have a limited, non-exclusive, non-transferable, revocable license to use the app for personal, non-commercial use. You are responsible for any content you submit, and we have the right to use it. You agree not to use the app for any unlawful purpose or in any way that violates these terms. The apps content is protected by intellectual property laws. We do not provide any warranties for the app or its content, and we are not liable for damages of any kind.
+    </string>
+
+    <string name="web_client_id">
+        517984014234-4g9eb0501o93cv11dfpbv0nblao3lfbc.apps.googleusercontent.com
+    </string>
+
+</resources>
